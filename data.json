@@ -1,0 +1,404 @@
+[
+  {
+    "nome": "Inácio de Antioquia",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 35 - c. 107",
+    "descricao": "Bispo de Antioquia e um dos Padres Apostólicos. Suas cartas, escritas a caminho do martírio, são fundamentais para a compreensão da eclesiologia e teologia cristã primitiva."
+  },
+  {
+    "nome": "Policarpo de Esmirna",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 69 - c. 155",
+    "descricao": "Bispo de Esmirna e discípulo do apóstolo João. É uma ponte vital entre a era apostólica e os pais da igreja, martirizado por sua fé."
+  },
+  {
+    "nome": "Justino Mártir",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 100 - c. 165",
+    "descricao": "Um dos primeiros e mais importantes apologistas cristãos. Buscou conectar a fé cristã com a filosofia grega, argumentando pela verdade do cristianismo perante o mundo pagão."
+  },
+  {
+    "nome": "Irineu de Lyon",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 130 - c. 202",
+    "descricao": "Bispo de Lyon, conhecido por sua obra 'Contra as Heresias', uma refutação detalhada do gnosticismo e uma defesa da fé apostólica. É um dos primeiros grandes teólogos sistemáticos."
+  },
+  {
+    "nome": "Tertuliano",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 160 - c. 220",
+    "descricao": "Teólogo prolífico de Cartago, foi o primeiro a escrever extensivamente em latim. Cunhou termos teológicos importantes, incluindo 'Trindade', e defendeu a fé cristã contra o paganismo e heresias."
+  },
+  {
+    "nome": "Orígenes de Alexandria",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 185 - c. 254",
+    "descricao": "Um dos mais influentes e eruditos teólogos da igreja primitiva. Seu trabalho em exegese bíblica, teologia sistemática e espiritualidade moldou o pensamento cristão por séculos, embora algumas de suas ideias tenham sido controversas."
+  },
+  {
+    "nome": "Atanásio de Alexandria",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 296 - 373",
+    "descricao": "Patriarca de Alexandria e principal defensor da divindade de Cristo contra a heresia ariana durante o século IV. Sua atuação no Concílio de Niceia foi decisiva para a formulação do Credo Niceno."
+  },
+  {
+    "nome": "Padres Capadócios",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "Século IV",
+    "descricao": "Grupo formado por Basílio de Cesareia, Gregório de Nazianzo e Gregório de Nissa. Foram fundamentais para a formulação final da doutrina da Trindade, distinguindo entre uma substância (ousia) e três pessoas (hypostaseis)."
+  },
+  {
+    "nome": "Agostinho de Hipona",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "354 - 430",
+    "descricao": "Considerado o teólogo mais influente da história do Ocidente. Suas obras, como 'Confissões' e 'A Cidade de Deus', abordam temas como graça, pecado original e a natureza de Deus, moldando a teologia medieval e reformada."
+  },
+  {
+    "nome": "Anselmo de Cantuária",
+    "periodo": "Idade Média (Escolástica)",
+    "datas": "1033 - 1109",
+    "descricao": "Pai da escolástica, conhecido por seu lema 'fé que busca a compreensão'. Desenvolveu o argumento ontológico para a existência de Deus e a teoria da satisfação sobre a expiação."
+  },
+  {
+    "nome": "Tomás de Aquino",
+    "periodo": "Idade Média (Escolástica)",
+    "datas": "1225 - 1274",
+    "descricao": "Principal nome da escolástica, integrou a filosofia de Aristóteles ao pensamento cristão. Sua 'Suma Teológica' é uma das obras mais influentes da teologia e filosofia ocidental, sendo a base do Tomismo."
+  },
+  {
+    "nome": "John Wycliffe",
+    "periodo": "Pré-Reforma",
+    "datas": "c. 1328 - 1384",
+    "descricao": "Considerado a 'Estrela da Manhã da Reforma', foi um teólogo inglês que defendeu a autoridade suprema das Escrituras e promoveu sua tradução para o vernáculo inglês."
+  },
+  {
+    "nome": "Martinho Lutero",
+    "periodo": "Reforma Protestante",
+    "datas": "1483 - 1546",
+    "descricao": "Figura central da Reforma Protestante. Sua teologia, centrada na justificação pela fé (Sola Fide) e na autoridade das Escrituras (Sola Scriptura), iniciou um movimento que redefiniu a igreja e a sociedade ocidental."
+  },
+  {
+    "nome": "Ulrico Zuínglio",
+    "periodo": "Reforma Protestante",
+    "datas": "1484 - 1531",
+    "descricao": "Líder da Reforma na Suíça (Zurique), conhecido por sua abordagem bíblica rigorosa e sua discordância com Lutero sobre a natureza da Ceia do Senhor, defendendo uma visão memorialista."
+  },
+  {
+    "nome": "João Calvino",
+    "periodo": "Reforma Protestante",
+    "datas": "1509 - 1564",
+    "descricao": "Teólogo francês e sistematizador da teologia reformada. Sua obra 'As Institutas da Religião Cristã' é um marco do pensamento protestante, influenciando igrejas em todo o mundo com sua ênfase na soberania de Deus."
+  },
+  {
+    "nome": "John Knox",
+    "periodo": "Reforma Protestante",
+    "datas": "c. 1514 - 1572",
+    "descricao": "Líder da Reforma na Escócia e fundador da Igreja Presbiteriana. Conhecido por sua pregação corajosa e seu papel na elaboração da Confissão de Fé Escocesa."
+  },
+  {
+    "nome": "John Owen",
+    "periodo": "Pós-Reforma (Puritanismo)",
+    "datas": "1616 - 1683",
+    "descricao": "Considerado um dos maiores teólogos puritanos ingleses. Suas obras sobre a Trindade, a expiação limitada e a santificação são profundas e influentes até hoje."
+  },
+  {
+    "nome": "Jonathan Edwards",
+    "periodo": "Pós-Reforma (Grande Despertar)",
+    "datas": "1703 - 1758",
+    "descricao": "Filósofo e teólogo congregacional americano, figura central no Primeiro Grande Despertar. É considerado um dos maiores pensadores da América, conhecido por sermões como 'Pecadores nas Mãos de um Deus Irado'."
+  },
+  {
+    "nome": "John Wesley",
+    "periodo": "Pós-Reforma (Metodismo)",
+    "datas": "1703 - 1791",
+    "descricao": "Clérigo anglicano e teólogo que, junto com seu irmão Charles, fundou o movimento metodista. Enfatizou a santidade pessoal e social, e a doutrina da graça preveniente."
+  },
+  {
+    "nome": "Friedrich Schleiermacher",
+    "periodo": "Igreja Contemporânea (Século XIX)",
+    "datas": "1768 - 1834",
+    "descricao": "Conhecido como o 'pai da teologia liberal moderna', redefiniu a teologia como a reflexão sobre o 'sentimento de dependência absoluta' de Deus, influenciando fortemente o protestantismo moderno."
+  },
+  {
+    "nome": "Charles Spurgeon",
+    "periodo": "Igreja Contemporânea (Século XIX)",
+    "datas": "1834 - 1892",
+    "descricao": "Pregador batista britânico conhecido como o 'Príncipe dos Pregadores'. Seus sermões e escritos continuam a ser amplamente lidos e influentes, marcados por uma teologia calvinista."
+  },
+  {
+    "nome": "Abraham Kuyper",
+    "periodo": "Igreja Contemporânea (Século XIX/XX)",
+    "datas": "1837 - 1920",
+    "descricao": "Teólogo, jornalista e primeiro-ministro da Holanda. Desenvolveu o neocalvinismo e a ideia da 'graça comum', afirmando que não há um centímetro quadrado da existência sobre o qual Cristo não clame: 'É meu!'."
+  },
+  {
+    "nome": "Karl Barth",
+    "periodo": "Igreja Contemporânea (Século XX)",
+    "datas": "1886 - 1968",
+    "descricao": "Teólogo suíço, talvez o mais influente do século XX. Líder do movimento neo-ortodoxo, sua 'Dogmática Eclesiástica' é uma obra monumental que recentralizou a teologia na auto-revelação de Deus em Cristo."
+  },
+  {
+    "nome": "Dietrich Bonhoeffer",
+    "periodo": "Igreja Contemporânea (Século XX)",
+    "datas": "1906 - 1945",
+    "descricao": "Teólogo luterano alemão e mártir da resistência anti-nazista. Suas obras 'Discipulado' e 'Resistência e Submissão' exploram o custo do discipulado em um mundo secularizado."
+  },
+  {
+    "nome": "C.S. Lewis",
+    "periodo": "Igreja Contemporânea (Século XX)",
+    "datas": "1898 - 1963",
+    "descricao": "Escritor, apologista e acadêmico anglicano. Embora não seja um teólogo sistemático, suas obras como 'Cristianismo Puro e Simples' e 'As Crônicas de Nárnia' tiveram um impacto profundo na apologética popular."
+  },
+  {
+    "nome": "John Stott",
+    "periodo": "Igreja Contemporânea (Século XX/XXI)",
+    "datas": "1921 - 2011",
+    "descricao": "Clérigo anglicano e um dos líderes mais influentes do movimento evangélico mundial. Foi o principal arquiteto do Pacto de Lausanne e um autor prolífico, conhecido por sua ênfase na pregação expositiva e na missão integral."
+  },
+  {
+    "nome": "Joseph Ratzinger (Bento XVI)",
+    "periodo": "Igreja Contemporânea (Século XX/XXI)",
+    "datas": "1927 - 2022",
+    "descricao": "Considerado um dos maiores teólogos católicos do século XX e início do XXI. Sua vasta obra aborda a relação entre fé e razão, liturgia e a centralidade de Cristo."
+  },
+  {
+    "nome": "Clemente de Roma",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 35 - c. 99",
+    "descricao": "Um dos Padres Apostólicos e autor de 1 Clemente, uma das primeiras cartas cristãs extra-canônicas. Defendeu a ordem eclesiástica e a unidade da igreja."
+  },
+  {
+    "nome": "Cipriano de Cartago",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "c. 200 - 258",
+    "descricao": "Bispo de Cartago e mártir. Escreveu extensivamente sobre a unidade da igreja, a disciplina eclesiástica e a relação entre fé e obras durante perseguições."
+  },
+  {
+    "nome": "João Crisóstomo",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "347 - 407",
+    "descricao": "Patriarca de Constantinopla, famoso por sua pregação expositiva poderosa ('boca de ouro'). Defensor da ética cristã e da aplicação pastoral das Escrituras."
+  },
+  {
+    "nome": "Jerônimo",
+    "periodo": "Igreja Antiga (Patrística)",
+    "datas": "347 - 420",
+    "descricao": "Tradutor da Vulgata Latina, que se tornou a Bíblia oficial da Igreja Ocidental por mais de mil anos. Seu trabalho estabeleceu padrões exegéticos duradouros."
+  },
+  {
+    "nome": "Gregório Magno",
+    "periodo": "Idade Média",
+    "datas": "c. 540 - 604",
+    "descricao": "Papa e doutor da Igreja. Reformou a liturgia, impulsionou a missão anglo-saxônica e escreveu obras pastorais influentes como a 'Regra Pastoral'."
+  },
+  {
+    "nome": "Pedro Lombardo",
+    "periodo": "Idade Média (Escolástica)",
+    "datas": "c. 1100 - 1160",
+    "descricao": "Teólogo medieval autor das 'Sentenças', o manual teológico padrão das universidades europeias por séculos, influenciando praticamente todos os escolásticos."
+  },
+  {
+    "nome": "João Hus",
+    "periodo": "Pré-Reforma",
+    "datas": "c. 1372 - 1415",
+    "descricao": "Reformador boêmio influenciado por Wycliffe. Defensor da supremacia das Escrituras, foi martirizado e tornou-se precursor direto da Reforma Protestante."
+  },
+  {
+    "nome": "Philipp Melanchthon",
+    "periodo": "Reforma Protestante",
+    "datas": "1497 - 1560",
+    "descricao": "Colaborador de Lutero e principal sistematizador da teologia luterana. Autor da 'Confissão de Augsburgo'. Conhecido como 'Professor da Alemanha'."
+  },
+  {
+    "nome": "Martinho Bucer",
+    "periodo": "Reforma Protestante",
+    "datas": "1491 - 1551",
+    "descricao": "Reformador em Estrasburgo, tentou unir luteranos e reformados. Mentor de Calvino em temas de liturgia e teologia pastoral."
+  },
+  {
+    "nome": "Teodoro Beza",
+    "periodo": "Reforma Protestante",
+    "datas": "1519 - 1605",
+    "descricao": "Sucessor de João Calvino em Genebra. Desenvolveu a teologia reformada em direção mais sistemática, influenciando os reformados do século XVII."
+  },
+  {
+    "nome": "Francis Turretin",
+    "periodo": "Pós-Reforma (Ortodoxia Reformada)",
+    "datas": "1623 - 1687",
+    "descricao": "Teólogo genebrino, autor das 'Institutas da Teologia Elética', um manual clássico da ortodoxia calvinista e referência na teologia sistemática reformada."
+  },
+  {
+    "nome": "Matthew Henry",
+    "periodo": "Pós-Reforma (Puritanismo)",
+    "datas": "1662 - 1714",
+    "descricao": "Pastor presbiteriano e autor do famoso 'Comentário Bíblico de Matthew Henry', amplamente usado por protestantes até hoje."
+  },
+  {
+    "nome": "B. B. Warfield",
+    "periodo": "Igreja Contemporânea (Século XIX/XX)",
+    "datas": "1851 - 1921",
+    "descricao": "Teólogo reformado de Princeton, grande defensor da inerrância bíblica e um dos últimos gigantes da 'velha Princeton'."
+  },
+  {
+    "nome": "Herman Bavinck",
+    "periodo": "Igreja Contemporânea (Século XIX/XX)",
+    "datas": "1854 - 1921",
+    "descricao": "Teólogo reformado holandês, autor da 'Dogmática Reformada', uma das maiores sistematizações teológicas reformadas modernas."
+  },
+  {
+    "nome": "A. W. Pink",
+    "periodo": "Igreja Contemporânea (Século XX)",
+    "datas": "1886 - 1952",
+    "descricao": "Teólogo reformado britânico, autor de obras clássicas como 'A Soberania de Deus'. Influenciou o evangelicalismo reformado moderno."
+  },
+  {
+    "nome": "J. I. Packer",
+    "periodo": "Igreja Contemporânea (Século XX/XXI)",
+    "datas": "1926 - 2020",
+    "descricao": "Teólogo anglicano e um dos mais importantes evangélicos do século XX. Autor de 'O Conhecimento de Deus' e defensor da ortodoxia reformada clássica."
+  },
+  {
+    "nome": "R. C. Sproul",
+    "periodo": "Igreja Contemporânea (Século XX/XXI)",
+    "datas": "1939 - 2017",
+    "descricao": "Pastor e teólogo reformado americano, fundador da Ligonier Ministries. Popularizou a teologia reformada para o grande público."
+  },
+  {
+    "nome": "John Piper",
+    "periodo": "Igreja Contemporânea (Século XX/XXI)",
+    "datas": "1946 - ",
+    "descricao": "Pastor batista reformado e teólogo do 'hedonismo cristão'. Influenciou gerações com suas obras e pregações centradas na glória de Deus."
+  },
+  {
+    "nome": "Thomas Watson",
+    "periodo": "Pós-Reforma (Puritanismo)",
+    "datas": "c. 1620 - 1686",
+    "descricao": "Um dos puritanos mais amados. Conhecido por sua clareza pastoral e profundidade devocional. Obras como 'A Body of Divinity' e 'The Doctrine of Repentance' são clássicos até hoje."
+  },
+  {
+    "nome": "Thomas Brooks",
+    "periodo": "Pós-Reforma (Puritanismo)",
+    "datas": "1608 - 1680",
+    "descricao": "Pastor e escritor de espiritualidade profunda. Autor de 'Precious Remedies Against Satan’s Devices', uma obra sobre tentação e santificação."
+  },
+  {
+    "nome": "John Flavel",
+    "periodo": "Pós-Reforma (Puritanismo)",
+    "datas": "1627 - 1691",
+    "descricao": "Pastor e autor conhecido por sua obra devocional e pastoral. Escreveu sobre a providência de Deus, mortificação e piedade prática."
+  },
+  {
+    "nome": "Richard Baxter",
+    "periodo": "Pós-Reforma (Puritanismo)",
+    "datas": "1615 - 1691",
+    "descricao": "Um dos mais influentes pastores puritanos. Obra 'O Pastor Aprovado' é um marco da teologia pastoral; autor prolífico e conciliador."
+  },
+  {
+    "nome": "John Bunyan",
+    "periodo": "Pós-Reforma (Puritanismo)",
+    "datas": "1628 - 1688",
+    "descricao": "Autor de 'O Peregrino', a obra mais conhecida da literatura cristã puritana. Escreveu também sobre graça, sofrimento e perseverança."
+  },
+  {
+    "nome": "Samuel Rutherford",
+    "periodo": "Pactuantes Escoceses",
+    "datas": "c. 1600 - 1661",
+    "descricao": "Teólogo e diplomata dos Covenanters. Autor das famosas 'Letters', marcadas por devoção profunda, e do influente tratado político 'Lex, Rex'."
+  },
+  {
+    "nome": "George Gillespie",
+    "periodo": "Pactuantes Escoceses",
+    "datas": "1613 - 1648",
+    "descricao": "Um dos mais brilhantes teólogos escoceses do século XVII. Participou da Assembleia de Westminster e escreveu sobre culto regulado e autoridade da igreja."
+  },
+  {
+    "nome": "David Dickson",
+    "periodo": "Pactuantes Escoceses",
+    "datas": "1583 - 1663",
+    "descricao": "Professor e coautor de comentários reformados importantes, como os 'Comentários de Westminster'. Defensor do presbiterianismo bíblico."
+  },
+  {
+    "nome": "James Durham",
+    "periodo": "Pactuantes Escoceses",
+    "datas": "1622 - 1658",
+    "descricao": "Teólogo presbiteriano escocês, autor de importantes comentários, incluindo um extenso comentário sobre Apocalipse usado por séculos."
+  },
+  {
+    "nome": "William Guthrie",
+    "periodo": "Pactuantes Escoceses",
+    "datas": "1620 - 1665",
+    "descricao": "Pastor escocês, autor de 'The Christian’s Great Interest', um clássico sobre certeza da salvação e segurança em Cristo."
+    },
+  {
+    "nome": "Zacarias Ursinus",
+    "periodo": "Reforma / Pós-Reforma",
+    "datas": "1534 - 1583",
+    "descricao": "Principal autor e expositor do Catecismo de Heidelberg. Seu comentário é uma das obras mais importantes da teologia reformada continental."
+  },
+  {
+    "nome": "Caspar Olevianus",
+    "periodo": "Reforma / Pós-Reforma",
+    "datas": "1536 - 1587",
+    "descricao": "Coautor do Catecismo de Heidelberg e um dos primeiros teólogos da aliança. Influenciou profundamente a teologia pactual reformada."
+  },
+  {
+    "nome": "Johannes Oecolampadius",
+    "periodo": "Reforma Protestante",
+    "datas": "1482 - 1531",
+    "descricao": "Reformador de Basileia, aliado de Zuínglio, influente na teologia sacramental, exegese e liturgia reformada."
+  },
+  {
+    "nome": "Heinrich Bullinger",
+    "periodo": "Reforma Protestante",
+    "datas": "1504 - 1575",
+    "descricao": "Sucessor de Zuínglio em Zurique e autor da 'Segunda Confissão Helvética', um dos principais símbolos de fé reformados."
+  },
+  {
+    "nome": "Martinho Bucer",
+    "periodo": "Reforma Protestante",
+    "datas": "1491 - 1551",
+    "descricao": "Importante reformador de Estrasburgo, mediador entre luteranos e reformados. Influenciou a liturgia e a teologia pastoral de Calvino."
+  },
+  {
+    "nome": "Guido de Brès",
+    "periodo": "Reforma Protestante",
+    "datas": "1522 - 1567",
+    "descricao": "Pastor reformado belga e autor da Confissão Belga, um dos documentos confessionais fundamentais do calvinismo."
+  },
+  {
+    "nome": "Johannes Wollebius",
+    "periodo": "Pós-Reforma (Ortodoxia Reformada)",
+    "datas": "1589 - 1629",
+    "descricao": "Teólogo suíço, autor da 'Compendium Theologiae Christianae', um manual clássico e conciso da teologia reformada."
+  },
+  {
+    "nome": "Petrus van Mastricht",
+    "periodo": "Pós-Reforma (Ortodoxia Reformada)",
+    "datas": "1630 - 1706",
+    "descricao": "Autor da monumental 'Theoretical-Practical Theology', elogiada por Jonathan Edwards como o melhor compêndio teológico já escrito."
+  },
+  {
+    "nome": "Wilhelmus à Brakel",
+    "periodo": "Pós-Reforma (Nadere Reformatie)",
+    "datas": "1635 - 1711",
+    "descricao": "Teólogo holandês da 'Segunda Reforma'. Sua obra 'A Theologia Prática' permanece um clássico devocional e dogmático."
+  },
+  {
+    "nome": "Herman Witsius",
+    "periodo": "Pós-Reforma (Ortodoxia Reformada)",
+    "datas": "1636 - 1708",
+    "descricao": "Teólogo holandês famoso por sua obra 'A Economia dos Pactos', uma das formulações mais influentes da teologia da aliança."
+  },
+  {
+    "nome": "Gisbertus Voetius",
+    "periodo": "Pós-Reforma (Ortodoxia Reformada)",
+    "datas": "1589 - 1676",
+    "descricao": "Líder da 'Segunda Reforma' holandesa, defensor da ortodoxia calvinista e adversário de Descartes na academia reformada."
+  },
+  {
+    "nome": "Franciscus Gomarus",
+    "periodo": "Reforma / Pós-Reforma",
+    "datas": "1563 - 1641",
+    "descricao": "Teólogo calvinista holandês e principal opositor de Jacobus Arminius, influenciando o Sínodo de Dort."
+  }
+]
